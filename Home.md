@@ -1,4 +1,4 @@
-**marketing to devops switch **
+1.**marketing to devops switch **
 
 when u r good at all these skills that a perfect marketing person needs why r u not seeking career in marketing rather devops, i mean how can i justify that i am a good marketing person and looking for change just for some thing i havent achieved in marketing and sspiring that to happen in devops profile
 
@@ -54,3 +54,5 @@ Quick Learning: The technology landscape evolves rapidly. Your ability to learn 
 Customer Empathy: Understanding the customer's perspective is vital in both marketing and DevOps. In DevOps, it translates to ensuring that the products and services delivered are reliable and user-friendly.
 
 Transitioning into DevOps from a marketing background might require learning technical skills related to infrastructure, automation, version control, and cloud platforms. However, the soft skills and mindset you've developed in marketing will certainly be valuable assets in your DevOps journey. Consider highlighting these transferable skills on your resume and during interviews to showcase how your marketing experience can contribute to the success of a DevOps team.
+
+2.https://www.youtube.com/watch?v=GX6fOvaS0Xs&t=241s - cloud champ video on devops interview
